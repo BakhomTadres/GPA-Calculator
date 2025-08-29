@@ -1,0 +1,88 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  font-size: 22px;
+}
+h2 {
+  text-align: center;
+}
+#gpaForm {
+  text-align: center;
+}
+input[type="text"] {
+  padding: 10px;
+  outline: none;
+  font-size: 22px;
+  border: none;
+  background-color: #d5d5d5;
+}
+input[type="number"] {
+  padding: 10px;
+  margin: 10px 0;
+  outline: none;
+  font-size: 20px;
+  background-color: #d5d5d5;
+  border: none;
+  width: 270px;
+}
+
+label.scientific,
+label.theoretical,
+input[type="radio"] {
+  cursor: pointer;
+  transition: 0.3s;
+}
+input[type="radio"]:checked + label {
+  color: red;
+}
+label.scientific:hover,
+label.theoretical:hover {
+  color: red;
+}
+label#deg {
+  margin-left: 95px;
+}
+button[type="submit"] {
+  padding: 15px;
+  margin-top: 20px;
+  background-color: red;
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  font-size: 22px;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button[type="submit"]:hover {
+  background-color: rgba(255, 0, 0, 0.8);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+table,
+th,
+td {
+  border: 1px solid #ddd;
+  text-align: center;
+}
+th,
+td {
+  padding: 10px;
+}
+th {
+  font-weight: bold;
+  color: #fff;
+  background-color: red;
+}
+.result {
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+  background-color: red;
+  padding: 20px;
+  text-align: center;
+}

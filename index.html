@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>GPA Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>GPA Calculator</h2>
+
+    <form id="gpaForm">
+      <div>
+        <label>Name Of Subject:</label>
+        <input type="text" name="subject" required />
+      </div>
+      <div>
+        <label id="deg">Degree:</label>
+        <input type="number" name="grade" min="0" max="100" required />
+      </div>
+      <div>
+        <label>Type:</label>
+        <input
+          id="scientific"
+          type="radio"
+          name="type"
+          value="scientific"
+          required
+        />
+        <label class="scientific" for="scientific">Scientific (3 Hours)</label>
+        <input
+          id="theoretical"
+          type="radio"
+          name="type"
+          value="theoretical"
+          required
+        />
+        <label class="theoretical" for="theoretical"
+          >Theoretical (2 Hours)</label
+        >
+      </div>
+      <button type="submit">Add Subject</button>
+    </form>
+
+    <table id="subjectsTable">
+      <thead>
+        <tr>
+          <th>Subject</th>
+          <th>Degree</th>
+          <th>GPA</th>
+          <th>Number Of Hours</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="result" id="finalGpa">Your GPA Is :</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
